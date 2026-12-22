@@ -1,0 +1,62 @@
+[
+  {
+    "id": "THR-1001",
+    "timestamp": "2026-12-18T14:21:05Z",
+    "src_ip": "185.220.101.42",
+    "dst_ip": "10.0.1.14",
+    "dst_port": 22,
+    "protocol": "SSH",
+    "threat_type": "Brute Force Attempt",
+    "severity": "Critical",
+    "risk_score": 94,
+    "status": "Blocked"
+  },
+  {
+    "id": "THR-1002",
+    "timestamp": "2026-12-18T14:22:18Z",
+    "src_ip": "91.199.212.52",
+    "dst_ip": "10.0.2.8",
+    "dst_port": 443,
+    "protocol": "HTTPS",
+    "threat_type": "SQL Injection Probe",
+    "severity": "High",
+    "risk_score": 78,
+    "status": "Investigating"
+  },
+  {
+    "id": "THR-1003",
+    "timestamp": "2026-12-18T14:23:40Z",
+    "src_ip": "45.155.205.233",
+    "dst_ip": "10.0.1.5",
+    "dst_port": 3389,
+    "protocol": "RDP",
+    "threat_type": "Credential Stuffing",
+    "severity": "High",
+    "risk_score": 81,
+    "status": "Blocked"
+  },
+  {
+    "id": "THR-1004",
+    "timestamp": "2026-12-18T14:24:11Z",
+    "src_ip": "10.0.3.21",
+    "dst_ip": "172.16.0.4",
+    "dst_port": 53,
+    "protocol": "DNS",
+    "threat_type": "DNS Tunneling Anomaly",
+    "severity": "Medium",
+    "risk_score": 56,
+    "status": "Monitoring"
+  },
+  {
+    "id": "THR-1005",
+    "timestamp": "2026-12-18T14:25:02Z",
+    "src_ip": "194.26.135.88",
+    "dst_ip": "10.0.1.10",
+    "dst_port": 80,
+    "protocol": "HTTP",
+    "threat_type": "DDoS Burst",
+    "severity": "Critical",
+    "risk_score": 91,
+    "status": "Mitigated"
+  }
+]
